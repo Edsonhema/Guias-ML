@@ -1,0 +1,11 @@
+{
+  "name": "Guías ML — Imprimir",
+  "short_name": "Guías ML",
+  "description": "Acomoda guías de MercadoLibre en hojas carta para imprimir",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#111118",
+  "theme_color": "#FFE600",
+  "orientation": "portrait",
+  "icons": []
+}
